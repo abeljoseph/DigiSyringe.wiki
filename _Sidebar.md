@@ -1,1 +1,1 @@
-Custom sidebar
+[Table of Contents](https://github.com/abeljoseph/DigiSyringe/wiki/Table-of-Contents)
